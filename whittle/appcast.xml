@@ -4,32 +4,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Whittle</title>
         <item>
-            <title>0.1.1</title>
-            <pubDate>Wed, 25 Nov 2026 19:53:37 -0600</pubDate>
-            <sparkle:version>5</sparkle:version>
-            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+            <title>0.1.2</title>
+            <pubDate>Tue, 08 Dec 2026 17:24:15 -0600</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Whittle 0.1.1
+            <description sparkle:format="markdown"><![CDATA[# Whittle 0.1.2
 
-## New since 0.1.0
+## New since 0.1.1
 
-- Try Whittle's keyboard controls with a guide that points to the controls in
-  the practice window. Skip anytime or replay it from **Help → Practice Walkthrough**.
-- Place, name, and edit markers at the start and end of a recording. Whittle
-  saves them with your project. Projects with markers at the recording edges
-  require this version or later.
-- Press **W** and **E** to jump to either end of the recording.
-- Press **Shift-F** to fit a selected loop and cue its start when paused. Press
-  **F** to fit the whole recording.
-- The playhead and timer keep moving when you switch to 10% speed during playback.
-- Whittle can send crash diagnostics to help fix crashes. To turn reporting
-  off, open **Settings → Privacy**.
+- Edit markers directly on the timeline. Command-click to add a marker,
+  double-click its handle to rename it, or use the handle's menu to delete it.
+  Marker rows in the sidebar now have delete buttons.
+- Drag in the timeline to select a loop, then drag either edge to fine-tune it.
+  When paused, creating a selection moves the playhead to its start.
+  Use **[** and **]** to move between the edges of the selection.
+- Playback continues when you adjust a loop while it plays.
+- The Command Palette keeps its search hint visible when the empty field has
+  focus and dims unavailable actions.
+- Whittle cleans up temporary media files left behind after an interrupted session.
 ]]></description>
-            <enclosure url="https://github.com/1xv-dev/whittle-releases/releases/download/v0.1.1/Whittle-0.1.1-arm64.app.zip" length="21172729" type="application/octet-stream" sparkle:edSignature="a3V+WwY151egMSNmj1hvT2LvV23vTtOUXKA7D8QXsKLnOBpdzyz+du9JlS3iXpe9r933RuVzcl2eND247KXzBQ=="></enclosure>
+            <enclosure url="https://github.com/1xv-dev/whittle-releases/releases/download/v0.1.2/Whittle-0.1.2-arm64.app.zip" length="21236538" type="application/octet-stream" sparkle:edSignature="s1FsdZm3xt2QKEKjyX7ttKxbXu2V6QGizktGGA8a5q+L1Ep4Q1sg/YfcxbYXDz7u1TIv2kr3P2+SsjZ3ScOrCA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: t3Gl0P0SSkUR3VgMCwmey1pNcX0KXeQG19kTEl+loOKDjE30B/8zit6uuzkC6TVAwozetE3pA6pryImX7ssTAg==
-length: 1982
+edSignature: RYQkTrio9Yi36Sn7xqPP28/YRCKSaMs7Ejd/zoVhmXsVXJHc/PKvyFeNChQ+8iEXUfWs6LSOzJt5gwRPBkVxBg==
+length: 1930
 -->
