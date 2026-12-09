@@ -4,31 +4,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Whittle</title>
         <item>
-            <title>0.1.2</title>
-            <pubDate>Tue, 08 Dec 2026 17:24:15 -0600</pubDate>
-            <sparkle:version>6</sparkle:version>
-            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+            <title>0.1.3</title>
+            <pubDate>Tue, 08 Dec 2026 18:01:34 -0600</pubDate>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Whittle 0.1.2
+            <description sparkle:format="markdown"><![CDATA[# Whittle 0.1.3
 
-## New since 0.1.1
-
-- Edit markers directly on the timeline. Command-click to add a marker,
-  double-click its handle to rename it, or use the handle's menu to delete it.
-  Marker rows in the sidebar now have delete buttons.
-- Drag in the timeline to select a loop, then drag either edge to fine-tune it.
-  When paused, creating a selection moves the playhead to its start.
-  Use **[** and **]** to move between the edges of the selection.
-- Playback continues when you adjust a loop while it plays.
-- The Command Palette keeps its search hint visible when the empty field has
-  focus and dims unavailable actions.
-- Whittle cleans up temporary media files left behind after an interrupted session.
+- ✨ **What’s New** opens after an update and shows up to five releases, newest first.
+- Open **Help → What’s New** anytime to catch up. Recent notes are available offline, and the full changelog is one click away on GitHub.
 ]]></description>
-            <enclosure url="https://github.com/1xv-dev/whittle-releases/releases/download/v0.1.2/Whittle-0.1.2-arm64.app.zip" length="21236538" type="application/octet-stream" sparkle:edSignature="s1FsdZm3xt2QKEKjyX7ttKxbXu2V6QGizktGGA8a5q+L1Ep4Q1sg/YfcxbYXDz7u1TIv2kr3P2+SsjZ3ScOrCA=="></enclosure>
+            <enclosure url="https://github.com/1xv-dev/whittle-releases/releases/download/v0.1.3/Whittle-0.1.3-arm64.app.zip" length="21296928" type="application/octet-stream" sparkle:edSignature="bLTs610pzMqOivAZfx10dxGzESMnxX3t1u2hPp+OAy/3gZ9ipqpWadEc/RViRR0fVVaJZeRQD1coJaQb4wO4Dw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: RYQkTrio9Yi36Sn7xqPP28/YRCKSaMs7Ejd/zoVhmXsVXJHc/PKvyFeNChQ+8iEXUfWs6LSOzJt5gwRPBkVxBg==
-length: 1930
+edSignature: Em5UsbsohOS+lreVd6k+Z524Iek4Qsn+jrPINCW7QawQQXg/Bww+7TeMLJMBc/uYN3uM6Q2tWbP5TJ1s7taTBg==
+length: 1463
 -->
